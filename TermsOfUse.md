@@ -1,4 +1,4 @@
-#Thank you for using XXTV! Before using this application, please read the following terms of use carefully. Your support is our motivation to create and improve.
+# Thank you for using XXTV! Before using this application, please read the following terms of use carefully. Your support is our motivation to create and improve.
 ## 1. Function Description
 XXTV's basic functions, such as channel adding, custom modules, and video playback, are all free.
 XXTV's paid features (program packages) primarily include paid subscriptions for program packages. After subscribing, recent program schedules of added channels are automatically available, along with detailed program information including posters, summaries, ratings, etc. Intelligent recommendations are provided for these programs, saving users the hassle of channel selection. The aim is to provide the most convenient viewing experience for users of specific channels.
